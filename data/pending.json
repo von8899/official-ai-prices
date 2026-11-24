@@ -1,6 +1,6 @@
 {
-  "candidate_hash": "75938c9a4dfc3152c20ed45a1b9fc09be204e8323f9c10a8cf7dba9985891838",
-  "checked_at": "2026-11-23T02:49:39.884996+00:00",
+  "candidate_hash": "048150a25482067e448842332b443c986635bbd73541bd6d293ffc820f0c22ca",
+  "checked_at": "2026-11-24T06:05:54.795426+00:00",
   "reasons": [
     "gpt-6-rosalind: >20% long_prices[0]",
     "gpt-6-rosalind: >20% long_prices[1]",
@@ -144,7 +144,7 @@
       {
         "name": "claude-opus-4-5-20251101",
         "platform": "anthropic",
-        "state": "current",
+        "state": "deprecated",
         "restricted": false,
         "note": "公开；别名 claude-opus-4-5",
         "prices": [
@@ -515,7 +515,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-11-23"
+        "admitted_on": "2026-11-24"
       },
       {
         "name": "chat-latest",
@@ -1096,7 +1096,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-23"
+        "admitted_on": "2026-11-24"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1119,7 +1119,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-23"
+        "admitted_on": "2026-11-24"
       },
       {
         "name": "gpt-rosalind-discovery",
