@@ -1,6 +1,6 @@
 {
-  "candidate_hash": "048150a25482067e448842332b443c986635bbd73541bd6d293ffc820f0c22ca",
-  "checked_at": "2026-11-24T06:05:54.795426+00:00",
+  "candidate_hash": "1179da010f28d787b9ac3828cf9d529a7b68266e47f8ae5497afd0e07c845d1b",
+  "checked_at": "2026-11-25T04:54:09.880767+00:00",
   "reasons": [
     "gpt-6-rosalind: >20% long_prices[0]",
     "gpt-6-rosalind: >20% long_prices[1]",
@@ -515,7 +515,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-11-24"
+        "admitted_on": "2026-11-25"
       },
       {
         "name": "chat-latest",
@@ -1096,7 +1096,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-24"
+        "admitted_on": "2026-11-25"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1119,7 +1119,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-24"
+        "admitted_on": "2026-11-25"
       },
       {
         "name": "gpt-rosalind-discovery",
@@ -1180,13 +1180,37 @@
     ],
     "pending_models": [
       {
+        "name": "gpt-6-astra-healthcare",
+        "platform": "openai",
+        "reason": "context_threshold_unconfirmed",
+        "source": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      {
         "name": "gpt-6-astra-law",
         "platform": "openai",
         "reason": "context_threshold_unconfirmed",
         "source": "https://developers.openai.com/api/docs/pricing.md"
       },
       {
+        "name": "gpt-6.1-sol-healthcare",
+        "platform": "openai",
+        "reason": "context_threshold_unconfirmed",
+        "source": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      {
+        "name": "gpt-6.2-astra-healthcare",
+        "platform": "openai",
+        "reason": "context_threshold_unconfirmed",
+        "source": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      {
         "name": "gpt-6.2-astra-law",
+        "platform": "openai",
+        "reason": "context_threshold_unconfirmed",
+        "source": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      {
+        "name": "gpt-6.2-sol-healthcare",
         "platform": "openai",
         "reason": "context_threshold_unconfirmed",
         "source": "https://developers.openai.com/api/docs/pricing.md"
