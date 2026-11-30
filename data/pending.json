@@ -1,6 +1,6 @@
 {
-  "candidate_hash": "9219033ddc11065beecb1c4681ae91631017ca498692467142165eb7c7b56606",
-  "checked_at": "2026-11-29T03:03:46.247712+00:00",
+  "candidate_hash": "345cf29009e60f621fbb35e3c3a56e37ea4a81f6131db0710c6c520ec4c32c99",
+  "checked_at": "2026-11-30T03:28:12.932618+00:00",
   "reasons": [
     "gpt-6-rosalind: >20% long_prices[0]",
     "gpt-6-rosalind: >20% long_prices[1]",
@@ -515,7 +515,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-11-29"
+        "admitted_on": "2026-11-30"
       },
       {
         "name": "chat-latest",
@@ -1096,7 +1096,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-29"
+        "admitted_on": "2026-11-30"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1119,7 +1119,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-29"
+        "admitted_on": "2026-11-30"
       },
       {
         "name": "gpt-rosalind-discovery",
