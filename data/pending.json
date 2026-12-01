@@ -1,7 +1,17 @@
 {
-  "candidate_hash": "345cf29009e60f621fbb35e3c3a56e37ea4a81f6131db0710c6c520ec4c32c99",
-  "checked_at": "2026-11-30T03:28:12.932618+00:00",
+  "candidate_hash": "db77c7761d5fa84c78cf70e1730cf5dcc7ca148cba4c475e6cb0c4004998a1f3",
+  "checked_at": "2026-12-01T10:56:38.787739+00:00",
   "reasons": [
+    "gpt-5.6-sol: >20% long_prices[0]",
+    "gpt-5.6-sol: >20% long_prices[1]",
+    "gpt-5.6-sol: >20% long_prices[2]",
+    "gpt-5.6-sol: >20% long_prices[3]",
+    "gpt-5.6-sol: >20% long_prices[4]",
+    "gpt-5.6-sol: >20% prices[0]",
+    "gpt-5.6-sol: >20% prices[1]",
+    "gpt-5.6-sol: >20% prices[2]",
+    "gpt-5.6-sol: >20% prices[3]",
+    "gpt-5.6-sol: >20% prices[4]",
     "gpt-6-rosalind: >20% long_prices[0]",
     "gpt-6-rosalind: >20% long_prices[1]",
     "gpt-6-rosalind: >20% long_prices[2]",
@@ -223,7 +233,7 @@
       {
         "name": "claude-sonnet-4-5-20250929",
         "platform": "anthropic",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "2026-11-30 退役；别名 claude-sonnet-4-5",
         "prices": [
@@ -232,7 +242,9 @@
           0.3,
           3.75,
           6.0
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-01"
       },
       {
         "name": "claude-sonnet-4-6",
@@ -285,7 +297,8 @@
           null,
           null
         ],
-        "scheduled_prices": []
+        "scheduled_prices": [],
+        "billed_as": "gemini-3.5-flash-lite"
       },
       {
         "name": "gemini-2.5-flash-lite",
@@ -306,22 +319,15 @@
         "platform": "gemini",
         "state": "deprecated",
         "restricted": false,
-        "threshold": 200000,
         "prices": [
-          1.25,
-          10.0,
-          0.125,
+          0.75,
+          3.75,
+          0.075,
           null,
           null
         ],
-        "long_prices": [
-          2.5,
-          15.0,
-          0.25,
-          null,
-          null
-        ],
-        "scheduled_prices": []
+        "scheduled_prices": [],
+        "billed_as": "gemini-3.8-flash"
       },
       {
         "name": "gemini-3-flash-preview",
@@ -443,9 +449,9 @@
         "state": "current",
         "restricted": false,
         "prices": [
-          2.0,
-          10.0,
-          0.1,
+          4.0,
+          20.0,
+          0.2,
           null,
           null
         ],
@@ -468,9 +474,9 @@
         "state": "current",
         "restricted": false,
         "prices": [
-          2.0,
-          10.0,
-          0.1,
+          4.0,
+          20.0,
+          0.2,
           null,
           null
         ],
@@ -515,7 +521,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-11-30"
+        "admitted_on": "2026-12-01"
       },
       {
         "name": "chat-latest",
@@ -877,18 +883,18 @@
         "threshold": 272000,
         "note": "官网当前列售；促销价至2026-11-30",
         "prices": [
-          4.0,
-          20.0,
-          0.4,
           5.0,
-          10.0
+          30.0,
+          0.5,
+          6.25,
+          12.5
         ],
         "long_prices": [
-          8.0,
-          30.0,
-          0.8,
           10.0,
-          20.0
+          45.0,
+          1.0,
+          12.5,
+          25.0
         ]
       },
       {
@@ -1096,7 +1102,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-30"
+        "admitted_on": "2026-12-01"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1119,7 +1125,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-11-30"
+        "admitted_on": "2026-12-01"
       },
       {
         "name": "gpt-rosalind-discovery",
