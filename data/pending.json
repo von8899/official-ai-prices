@@ -1,7 +1,9 @@
 {
-  "candidate_hash": "db77c7761d5fa84c78cf70e1730cf5dcc7ca148cba4c475e6cb0c4004998a1f3",
-  "checked_at": "2026-12-01T10:56:38.787739+00:00",
+  "candidate_hash": "21915da6e1a9f7af94e38d68c524e7534a44fa28243bf4625d3ff5f54fd8b840",
+  "checked_at": "2026-12-02T17:28:44.682865+00:00",
   "reasons": [
+    "gemini-4-argon: structural scheduled_prices",
+    "gemini-4-carbon: structural scheduled_prices",
     "gpt-5.6-sol: >20% long_prices[0]",
     "gpt-5.6-sol: >20% long_prices[1]",
     "gpt-5.6-sol: >20% long_prices[2]",
@@ -244,7 +246,7 @@
           6.0
         ],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-01"
+        "archived_on": "2026-12-02"
       },
       {
         "name": "claude-sonnet-4-6",
@@ -288,7 +290,7 @@
       {
         "name": "gemini-2.5-flash",
         "platform": "gemini",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "prices": [
           0.3,
@@ -298,7 +300,8 @@
           null
         ],
         "scheduled_prices": [],
-        "billed_as": "gemini-3.5-flash-lite"
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-02"
       },
       {
         "name": "gemini-2.5-flash-lite",
@@ -317,17 +320,26 @@
       {
         "name": "gemini-2.5-pro",
         "platform": "gemini",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
+        "threshold": 200000,
         "prices": [
-          0.75,
-          3.75,
-          0.075,
+          1.25,
+          10.0,
+          0.125,
+          null,
+          null
+        ],
+        "long_prices": [
+          2.5,
+          15.0,
+          0.25,
           null,
           null
         ],
         "scheduled_prices": [],
-        "billed_as": "gemini-3.8-flash"
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-02"
       },
       {
         "name": "gemini-3-flash-preview",
@@ -455,18 +467,7 @@
           null,
           null
         ],
-        "scheduled_prices": [
-          {
-            "from": "2026-12-01",
-            "prices": [
-              4.0,
-              20.0,
-              0.2,
-              null,
-              null
-            ]
-          }
-        ]
+        "scheduled_prices": []
       },
       {
         "name": "gemini-4-carbon",
@@ -480,18 +481,7 @@
           null,
           null
         ],
-        "scheduled_prices": [
-          {
-            "from": "2026-12-01",
-            "prices": [
-              4.0,
-              20.0,
-              0.2,
-              null,
-              null
-            ]
-          }
-        ]
+        "scheduled_prices": []
       },
       {
         "name": "gemini-4-hydrogen",
@@ -521,7 +511,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-12-01"
+        "admitted_on": "2026-12-02"
       },
       {
         "name": "chat-latest",
@@ -1102,7 +1092,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-01"
+        "admitted_on": "2026-12-02"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1125,7 +1115,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-01"
+        "admitted_on": "2026-12-02"
       },
       {
         "name": "gpt-rosalind-discovery",
