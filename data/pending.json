@@ -1,6 +1,6 @@
 {
-  "candidate_hash": "21915da6e1a9f7af94e38d68c524e7534a44fa28243bf4625d3ff5f54fd8b840",
-  "checked_at": "2026-12-02T17:28:44.682865+00:00",
+  "candidate_hash": "b07796cff409a1e5e4a892edd33d041b5d6d92dadb71ffde6811c01826201127",
+  "checked_at": "2026-12-03T21:34:53.383530+00:00",
   "reasons": [
     "gemini-4-argon: structural scheduled_prices",
     "gemini-4-carbon: structural scheduled_prices",
@@ -14,6 +14,7 @@
     "gpt-5.6-sol: >20% prices[2]",
     "gpt-5.6-sol: >20% prices[3]",
     "gpt-5.6-sol: >20% prices[4]",
+    "gpt-6-cyber: component availability",
     "gpt-6-rosalind: >20% long_prices[0]",
     "gpt-6-rosalind: >20% long_prices[1]",
     "gpt-6-rosalind: >20% long_prices[2]",
@@ -246,7 +247,7 @@
           6.0
         ],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-02"
+        "archived_on": "2026-12-03"
       },
       {
         "name": "claude-sonnet-4-6",
@@ -301,7 +302,7 @@
         ],
         "scheduled_prices": [],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-02"
+        "archived_on": "2026-12-03"
       },
       {
         "name": "gemini-2.5-flash-lite",
@@ -339,7 +340,7 @@
         ],
         "scheduled_prices": [],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-02"
+        "archived_on": "2026-12-03"
       },
       {
         "name": "gemini-3-flash-preview",
@@ -458,7 +459,7 @@
       {
         "name": "gemini-4-argon",
         "platform": "gemini",
-        "state": "current",
+        "state": "deprecated",
         "restricted": false,
         "prices": [
           4.0,
@@ -511,7 +512,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-12-02"
+        "admitted_on": "2026-12-03"
       },
       {
         "name": "chat-latest",
@@ -961,8 +962,8 @@
           40.0,
           150.0,
           4.0,
-          null,
-          null
+          50.0,
+          100.0
         ]
       },
       {
@@ -1092,7 +1093,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-02"
+        "admitted_on": "2026-12-03"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1115,7 +1116,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-02"
+        "admitted_on": "2026-12-03"
       },
       {
         "name": "gpt-rosalind-discovery",

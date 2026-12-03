@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T17:28:44.682865+00:00",
+  "checked_at": "2026-12-03T21:34:53.383530+00:00",
   "verified_at": "2026-11-17T04:32:10.981484+00:00",
   "status": "review_required",
   "catalog_path": "catalog.3fda8a9bfa1455e20531e39932255096da24d1aee1699e2db6f47ff2a3d3e28c.json",
   "sha256": "3fda8a9bfa1455e20531e39932255096da24d1aee1699e2db6f47ff2a3d3e28c",
   "model_count": 67,
-  "pending_count": 22
+  "pending_count": 23
 }
