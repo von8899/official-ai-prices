@@ -1,6 +1,6 @@
 {
-  "candidate_hash": "82bd50087070bc67943d2b8e535a3d92380c05b3943d37060e552adc651491e7",
-  "checked_at": "2026-12-08T07:44:19.481072+00:00",
+  "candidate_hash": "37618803f6aaff13110af65d6bfa3c8234cad9702a5ed076696c786974a4a4bc",
+  "checked_at": "2026-12-09T06:47:49.690956+00:00",
   "reasons": [
     "gemini-4-argon: structural scheduled_prices",
     "gemini-4-carbon: structural scheduled_prices",
@@ -247,7 +247,7 @@
           6.0
         ],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-08"
+        "archived_on": "2026-12-09"
       },
       {
         "name": "claude-sonnet-4-6",
@@ -302,7 +302,7 @@
         ],
         "scheduled_prices": [],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-08"
+        "archived_on": "2026-12-09"
       },
       {
         "name": "gemini-2.5-flash-lite",
@@ -340,7 +340,7 @@
         ],
         "scheduled_prices": [],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-08"
+        "archived_on": "2026-12-09"
       },
       {
         "name": "gemini-3-flash-preview",
@@ -512,7 +512,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-12-08"
+        "admitted_on": "2026-12-09"
       },
       {
         "name": "chat-latest",
@@ -1093,7 +1093,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-08"
+        "admitted_on": "2026-12-09"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1116,7 +1116,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-08"
+        "admitted_on": "2026-12-09"
       },
       {
         "name": "gpt-rosalind-discovery",
