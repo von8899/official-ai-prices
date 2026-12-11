@@ -1,6 +1,6 @@
 {
-  "candidate_hash": "d0544c471de69b5b596d0d00ee4a0b8ea00eb7353b332f7b1deacbc3ba318f19",
-  "checked_at": "2026-12-10T10:27:32.274370+00:00",
+  "candidate_hash": "13f36a436d83d098a0b2824d33f85c2db13da05882de47bd71c1391b834e890e",
+  "checked_at": "2026-12-11T11:35:45.784555+00:00",
   "reasons": [
     "gemini-4-argon: structural scheduled_prices",
     "gemini-4-carbon: structural scheduled_prices",
@@ -247,7 +247,7 @@
           6.0
         ],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-10"
+        "archived_on": "2026-12-11"
       },
       {
         "name": "claude-sonnet-4-6",
@@ -302,7 +302,7 @@
         ],
         "scheduled_prices": [],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-10"
+        "archived_on": "2026-12-11"
       },
       {
         "name": "gemini-2.5-flash-lite",
@@ -340,7 +340,7 @@
         ],
         "scheduled_prices": [],
         "archive_reason": "official_retired",
-        "archived_on": "2026-12-10"
+        "archived_on": "2026-12-11"
       },
       {
         "name": "gemini-3-flash-preview",
@@ -512,7 +512,7 @@
         ],
         "scheduled_prices": [],
         "admission": "official_standard",
-        "admitted_on": "2026-12-10"
+        "admitted_on": "2026-12-11"
       },
       {
         "name": "chat-latest",
@@ -586,7 +586,7 @@
       {
         "name": "gpt-5",
         "platform": "openai",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "待退役 2026-12-11",
         "prices": [
@@ -595,12 +595,14 @@
           0.125,
           null,
           null
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-11"
       },
       {
         "name": "gpt-5-mini",
         "platform": "openai",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "待退役 2026-12-11",
         "prices": [
@@ -609,12 +611,14 @@
           0.025,
           null,
           null
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-11"
       },
       {
         "name": "gpt-5-nano",
         "platform": "openai",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "待退役 2026-12-11",
         "prices": [
@@ -623,12 +627,14 @@
           0.005,
           null,
           null
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-11"
       },
       {
         "name": "gpt-5-pro",
         "platform": "openai",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "待退役 2026-12-11",
         "prices": [
@@ -637,7 +643,9 @@
           null,
           null,
           null
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-11"
       },
       {
         "name": "gpt-5-search-api",
@@ -1093,7 +1101,7 @@
           40.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-10"
+        "admitted_on": "2026-12-11"
       },
       {
         "name": "gpt-6.2-sol",
@@ -1116,7 +1124,7 @@
           10.0
         ],
         "admission": "official_standard",
-        "admitted_on": "2026-12-10"
+        "admitted_on": "2026-12-11"
       },
       {
         "name": "gpt-rosalind-discovery",
@@ -1149,7 +1157,7 @@
       {
         "name": "o3",
         "platform": "openai",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "待退役 2026-12-11",
         "prices": [
@@ -1158,12 +1166,14 @@
           0.5,
           null,
           null
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-11"
       },
       {
         "name": "o3-pro",
         "platform": "openai",
-        "state": "deprecated",
+        "state": "retired",
         "restricted": false,
         "note": "待退役 2026-12-11",
         "prices": [
@@ -1172,7 +1182,9 @@
           null,
           null,
           null
-        ]
+        ],
+        "archive_reason": "official_retired",
+        "archived_on": "2026-12-11"
       }
     ],
     "pending_models": [
